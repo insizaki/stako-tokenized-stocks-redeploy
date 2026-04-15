@@ -36,11 +36,9 @@ function StockListItem({ symbol, name, price, logo, color }: StockListItemProps)
                 </div>
 
                 <div className="h-10 w-24">
-                    <ResponsiveContainer width="100%" height="100%">
-                        <AreaChart data={data}>
-                            <Area type="monotone" dataKey="value" stroke="#3b82f6" fill="#eff6ff" strokeWidth={2} />
-                        </AreaChart>
-                    </ResponsiveContainer>
+                    <AreaChart width={96} height={40} data={data}>
+                        <Area type="monotone" dataKey="value" stroke="#3b82f6" fill="#eff6ff" strokeWidth={2} />
+                    </AreaChart>
                 </div>
 
                 <div className="text-right">

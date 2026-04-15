@@ -1,6 +1,13 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-jakarta), sans-serif;
+  --font-heading: var(--font-jakarta), sans-serif;
+  --font-mono: var(--font-space-mono), monospace;
+}
 
 :root {
   --background: #ffffff;
@@ -133,6 +140,7 @@ body {
   0% {
     background-position: -200% 0;
   }
+
   100% {
     background-position: 200% 0;
   }
@@ -140,10 +148,13 @@ body {
 
 /* Slow bounce for ready indicator */
 @keyframes bounce-slow {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: translateY(-5px) translateZ(0);
     animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
   }
+
   50% {
     transform: translateY(0) translateZ(0);
     animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
@@ -152,9 +163,12 @@ body {
 
 /* Slow pulse for ready text */
 @keyframes pulse-slow {
-  0%, 100% {
+
+  0%,
+  100% {
     opacity: 0.3;
   }
+
   50% {
     opacity: 0.6;
   }

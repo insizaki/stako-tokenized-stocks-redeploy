@@ -1,6 +1,6 @@
 "use client";
 
-import { Home, Repeat, FileText, Settings, LogOut } from "lucide-react";
+import { Home, Repeat, FileText, Settings, LogOut, User } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -40,16 +40,8 @@ export function Sidebar() {
 
             <div className="mt-auto pt-6 border-t border-gray-100">
                 <div className="flex items-center gap-3 px-2 mb-4">
-                    <div className="relative w-10 h-10 rounded-full overflow-hidden border border-gray-200">
-                        <Image
-                            src="/images/avatar-placeholder.png"
-                            alt="User Avatar"
-                            fill
-                            className="object-cover"
-                            onError={(e) => {
-                                e.currentTarget.src = "https://ui-avatars.com/api/?name=Alexia+Putellas&background=random";
-                            }}
-                        />
+                    <div className="relative w-10 h-10 rounded-full overflow-hidden border border-gray-200 bg-gray-50 flex items-center justify-center">
+                        <User className="w-6 h-6 text-gray-400" />
                     </div>
                     <div className="overflow-hidden">
                         <h4 className="font-semibold text-sm truncate">Alexia Putellas</h4>
